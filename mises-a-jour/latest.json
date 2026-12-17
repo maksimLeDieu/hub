@@ -1,11 +1,11 @@
 {
-  "version": "2.2.1",
-  "notes": "Mises \u00e0 jour automatiques branch\u00e9es sur le d\u00e9p\u00f4t HUB.",
-  "pub_date": "2026-12-17T20:00:00Z",
+  "version": "2.2.2",
+  "notes": "Message d'erreur Gmail d\u00e9taill\u00e9.",
+  "pub_date": "2026-12-17T20:15:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNVpTYm93ZC9tQzlJL2pIMVFMTGRlZ2Y1Z3FJUy92dkxKWnY2YWRKTXoxdDF4T1BHdVowb05reXdJNzcyQzRPeC9YYi9aTWZGZEg3YkRvUExad1F2NVVsVWkwMkcwZGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM3NDcyCWZpbGU6Q2VudHJlIGRlIGNvbnRyw7RsZV8yLjIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4yLjEKKzNYbGZLTitOM1JDNnVKaGxZODFqNUtRbUx0N1FxaEJ2QWlRWkE5ZjQ5VE5KaGZaRU1MU0M5RDJsd1dtQUQvaXp5VVZqM0lzQ1VUbUIwT0RLRVNNQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/maksimLeDieu/HUB/main/mises-a-jour/Centre-de-controle_2.2.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNVpTYm93ZC9tQzl4UkFwTGlMWTMrTWxYcEpKRnNaWnFIYk5wbTdpelF4SGdYWHF2TngwMVBDNmRIcElaWmlvSWZoQWZTeVBYOGNPWW0rQW5JeWhEb3N5N2ovQlZmdGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM4MTg5CWZpbGU6Q2VudHJlIGRlIGNvbnRyw7RsZV8yLjIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4yLjIKNDNNNFYyd2taMVVIaEpwZUdad0lhQ2RxL0pMRHpGWEVjdFdVcUZ6OHZMUWg1UlN3ZEJuNjF2ckg4c0w5Q0NhakYzN0xubytOeWNMaitob1pOUXczQ0E9PQo=",
+      "url": "https://raw.githubusercontent.com/maksimLeDieu/HUB/main/mises-a-jour/Centre-de-controle_2.2.2_x64-setup.exe"
     }
   }
 }
