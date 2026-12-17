@@ -1,11 +1,11 @@
 {
-  "version": "2.3.0",
-  "notes": "Mails refaits, code \u00e0 chaque rubrique.",
-  "pub_date": "2026-12-17T20:30:00Z",
+  "version": "2.4.0",
+  "notes": "Mails affich\u00e9s comme dans Gmail.",
+  "pub_date": "2026-12-17T20:40:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNVpTYm93ZC9tQzkrcnBETXNGZ3laT3ZSaHFKdUFSZllDTmJQVVdwb1lrM1FVQjlXRi84R21HL1RucHIvaUNLRVNST3R6WDZFc3U2TXFjS3RTVXJBY2ZiSEswSXRXNXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM4OTM4CWZpbGU6Q2VudHJlIGRlIGNvbnRyw7RsZV8yLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4zLjAKaE9ieGpuZXZuemtrazFLYlJMenNpcm9XYVBJVkh1UWhXWGd4VVZJcUhkSXdXSUdSQTJ3NTNjd0Z4aHJ0YjRDSnpoWmEzWEFFRXNGWjFNSzFzVzhKQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/maksimLeDieu/HUB/main/mises-a-jour/Centre-de-controle_2.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNVpTYm93ZC9tQzN5L2xWZWJpdTg2Vk5JYnFMb3JMNk9mOGI5VTZCdTQrR0plUW8reWthU3lTR3c0bmRibGhCK1FKODhUakZtajNQV3VRUlhhSXVZVFdpM1NMVWhVY2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM5NDA2CWZpbGU6Q2VudHJlIGRlIGNvbnRyw7RsZV8yLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi40LjAKT2hHNVFUVDQ0dTlvZ2JOMHhrYmJrN1o1S1I5bHA5dldNeXdTdWF1M0NWajVYRWZFWUZHZU5kakNQMjlhbmdoQThrUkwzYnhjUGxpakZDTGdoYUpaQnc9PQo=",
+      "url": "https://raw.githubusercontent.com/maksimLeDieu/HUB/main/mises-a-jour/Centre-de-controle_2.4.0_x64-setup.exe"
     }
   }
 }
