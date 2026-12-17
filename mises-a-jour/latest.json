@@ -1,11 +1,11 @@
 {
-  "version": "2.4.0",
-  "notes": "Mails affich\u00e9s comme dans Gmail.",
-  "pub_date": "2026-12-17T20:40:00Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNVpTYm93ZC9tQzN5L2xWZWJpdTg2Vk5JYnFMb3JMNk9mOGI5VTZCdTQrR0plUW8reWthU3lTR3c0bmRibGhCK1FKODhUakZtajNQV3VRUlhhSXVZVFdpM1NMVWhVY2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM5NDA2CWZpbGU6Q2VudHJlIGRlIGNvbnRyw7RsZV8yLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi40LjAKT2hHNVFUVDQ0dTlvZ2JOMHhrYmJrN1o1S1I5bHA5dldNeXdTdWF1M0NWajVYRWZFWUZHZU5kakNQMjlhbmdoQThrUkwzYnhjUGxpakZDTGdoYUpaQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/maksimLeDieu/HUB/main/mises-a-jour/Centre-de-controle_2.4.0_x64-setup.exe"
-    }
+ "version": "2.5.0",
+ "notes": "Libellés Gmail, tri des mails, brouillons préparés, mode Travail/Repos, code seulement pour les Mails",
+ "pub_date": "2026-12-17T20:50:00Z",
+ "platforms": {
+  "windows-x86_64": {
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNVpTYm93ZC9tQ3k3T0d1Z1lwUTBnV2VJczNleWdYK1ViR2swdVgzNnBkbmxqOTY2SnorT3M5Szc1QTd3NlFTRHZDaC9uK3JEalZvODJZNWd1UEVPc3FERFdINlkySmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQwMzgzCWZpbGU6Q2VudHJlIGRlIGNvbnRyw7RsZV8yLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi41LjAKaTBXb09NU3hTOTVGMFhVVG4rZWwxSVJ1d2xYczZpTkhWT1VwU0tYUGdyQXhkTmExVmxObC9JN0Q2NWpHZlI3enV0Y2RaMUQ5M3ZTY0RCQ2NUNEoyQ2c9PQo=",
+   "url": "https://raw.githubusercontent.com/maksimLeDieu/HUB/main/mises-a-jour/Centre-de-controle_2.5.0_x64-setup.exe"
   }
+ }
 }
